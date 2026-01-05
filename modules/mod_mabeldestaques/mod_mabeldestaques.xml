@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension
+	type="module"
+	version="1.7"
+	client="site"
+	method="upgrade">
+	<name>Destaques Mabel</name>
+	<author>Carlos </author>
+	<creationDate>Maio 2015</creationDate>
+	<copyright>Copyright (C) 2015 - Site 7 Dias</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>carlos@ibsweb.com.br</authorEmail>
+	<authorUrl>www.site7dias.com.br</authorUrl>
+	<version>2.0</version>
+	<description>Destaques Site Mabel Manzi.</description>
+	<files>
+		<filename module="mod_mabeldestaques">mod_mabeldestaques.php</filename>
+		<folder>tmpl</folder>
+		<folder>js</folder>
+		<folder>css</folder>
+		<filename>helper.php</filename>
+		<filename>index.html</filename>		<filename>mod_mabeldestaques.xml</filename>
+	</files>
+	
+	<help key="JHELP_EXTENSIONS_MODULE_MANAGER_SYNDICATION_FEEDS" />
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+			<field name="catid" type="sql" default="10" label="Selecione a Categoria" query="SELECT id, title FROM #__categories where extension ='com_content'" key_field="id" value_field="title" required="true">
+       <option value="">Selecione</option>
+		</field>
+				
+
+			</fieldset>
+			<fieldset
+				name="advanced">
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					description="JFIELD_ALT_MODULE_LAYOUT_DESC" />
+				<field
+					name="moduleclass_sfx"
+					type="text"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC" />
+				<field
+					name="cache"
+					type="list"
+					default="0"
+					label="COM_MODULES_FIELD_CACHING_LABEL"
+					description="COM_MODULES_FIELD_CACHING_DESC">
+					<option
+						value="0">COM_MODULES_FIELD_VALUE_NOCACHING</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

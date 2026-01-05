@@ -1,0 +1,28 @@
+.redes {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.mabel {
+    padding-right: 20px;
+}
+.mabel a {
+	color: #d19f3c;
+	font-size: 30px;
+	padding-left: 5px;
+}
+.splash a {
+	color: #d19f3c;
+	font-size: 30px;
+	padding-left: 5px;
+}
+.splash a:hover {
+	color: #908b8b;
+}
+.mabel a:hover {
+	color: #908b8b;
+}
+.lenEnd a {
+    color: #939393;
+}

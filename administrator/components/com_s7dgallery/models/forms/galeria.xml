@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+
+              <field name="id" type="text" default="0" label="COM_S7DGALLERY_FORM_LBL_GALERIA_ID"
+            readonly="true" class="readonly"
+            description="JGLOBAL_FIELD_ID_DESC" /> 
+
+       <field name="titulo" type="text"
+                
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_TITULO"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_TITULO" 
+                
+                
+                 required="true"  /> 
+
+      <field name="images" type="hidden" default="" label="images"  /> 
+
+       <field name="catid" type="category"
+                
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_CATID"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_CATID" 
+                
+                
+                 required="true" 
+            extension="com_s7dgallery"
+            menu_published="0"
+            filter="raw"
+            option_on="Yes"
+            option_off="Yes" /> 
+
+ 
+		<field name="filter_catid" type="category"
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_CATID"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_CATID"  extension="com_s7dgallery" show_root="1" onchange="this.form.submit();" /> 
+
+       <field name="acesso" type="accesslevel"
+                
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_ACESSO"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_ACESSO" 
+                
+                
+                 /> 
+
+       <field name="created_by" type="createdby" default="" 
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_CREATED_BY"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_CREATED_BY"  /> 
+
+       <field name="idioma" type="language"
+                
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_IDIOMA"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_IDIOMA" 
+                
+                
+                
+            client="administrator" /> 
+
+       <field name="data" type="timecreated" default="" 
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_DATA"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_DATA"  /> 
+
+       <field name="revisado" type="timeupdated" default="" 
+            label="COM_S7DGALLERY_FORM_LBL_GALERIA_REVISADO"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_REVISADO"  /> 
+
+       <field name="capa" type="media"
+                
+            label="Capa"
+            description="COM_S7DGALLERY_FORM_DESC_GALERIA_CAPA" 
+            directory="s7dgallery" size="500"/> 
+		<field name="myfilevalue" type="file" label="Enter some text" description="Choose an image from your computer with maximum 100KB" size="10" accept="image/*" />
+
+         <field
+        name="state"
+        type="list"
+        label="JSTATUS"
+        description="JFIELD_PUBLISHED_DESC"
+        class="inputbox"
+        size="1"
+        default="1">
+        <option value="1">JPUBLISHED</option>
+        <option value="0">JUNPUBLISHED</option>
+        <option value="2">JARCHIVED</option>
+        <option value="-2">JTRASHED</option>
+    </field> 
+
+                        <field name="checked_out" type="hidden" filter="unset" />
+        <field name="checked_out_time" type="hidden" filter="unset" /> 
+
+ </fieldset> 
+
+ <fieldset 
+                        name="accesscontrol">
+                       <field name="asset_id" type="hidden" filter="unset" />
+                       <field name="rules"
+                            type="rules"
+                            label="JFIELD_RULES_LABEL"
+                            translate_label="false"
+                            filter="rules"
+                            validate="rules"
+                            class="inputbox"
+                            component="com_s7dgallery"
+                            section="galeria"
+                        />
+
+	</fieldset>
+
+</form>

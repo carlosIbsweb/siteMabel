@@ -1,0 +1,13 @@
+/*Álbuns*/
+#s7dGallery {}
+#s7dGallery ul {display:table; text-align:center}
+#s7dGallery li {display:inline-table; width:200px; text-align:center;margin: 0 8px;}
+#s7dGallery li p {text-decoration:none;    padding: 10px; font-size: 13px;
+color: rgb(122, 95, 28);}
+#s7dGallery h2 {text-align:left; margin-left:20px}
+/*galeria*/
+#s7dGalleryPopup {margin-bottom:20px;}
+#s7dGalleryPopup ul {text-align:center; display:table; margin:0 auto; margin-bottom:20px !important}
+#s7dGalleryPopup li {display:inline-table; margin:10px; width: 200px; }
+#s7dGalleryPopup li img  {border: 1px solid rgb(122, 95, 28);}
+#s7dGalleryPopup h2 { margin-left:20px}

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension
+	type="module"
+	version="1.7"
+	client="site"
+	method="upgrade">
+	<name>S7D Vídeos Gallery</name>
+	<author>Carlos </author>
+	<creationDate>Maio 2015</creationDate>
+	<copyright>Copyright (C) 2015 - Site 7 Dias</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>carlos@ibsweb.com.br</authorEmail>
+	<authorUrl>www.site7dias.com.br</authorUrl>
+	<version>1.1</version>
+	<description>Lista de vídeos do youtube e vímeo</description>
+	<files>
+		<filename module="mod_s7dvideos">mod_s7dvideos.php</filename>
+		<folder>tmpl</folder>
+		<folder>js</folder>
+		<folder>images</folder>
+		<folder>css</folder>
+		<filename>helper.php</filename>
+		<filename>index.html</filename>		<filename>mod_s7dvideos.xml</filename>
+	</files>
+	
+	<help key="JHELP_EXTENSIONS_MODULE_MANAGER_SYNDICATION_FEEDS" />
+	<updateservers>
+		<server type="extension" priority="1" name="S7D Vídeos Update">http://site7dias.com.br/extensions/mod_s7dvideos_update.xml</server>
+	</updateservers>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+			<field
+					name="lVideo"
+					type="textarea"
+					default=""
+					label="Vídeos"
+					columns="10"
+					rows="12"
+					description="Inserir urls completas dos videos do youtube ou vímeo. Ex:https://www.youtube.com/watch?v=RuAJp98F_5w" />
+			<field
+					name="width"
+					type="text"
+					default="218"
+					label="Largura das imagens"
+					size="20"
+					description="Largua das imagens" />
+			<field name="exTitle" type="list" default="1" label="Exibir Título" description="Exibrir título dos vídeos.">
+			<option value="0">Não</option>
+			<option value="1">Sim</option>
+			</field>
+			<field
+					name="limite"
+					type="text"
+					default="50"
+					label="Limite do Título"
+					size="20"
+					description="Limite de caracteres do título dos vídeos." />
+			<field name="jquery" type="list" default="1" label="Jquery" description="Usar jquery do módulo">
+			<option value="0">Não</option>
+			<option value="1">Sim</option>
+			</field>
+					
+			
+					
+				
+
+			</fieldset>
+			<fieldset
+				name="advanced">
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					description="JFIELD_ALT_MODULE_LAYOUT_DESC" />
+				<field
+					name="moduleclass_sfx"
+					type="text"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC" />
+				<field
+					name="cache"
+					type="list"
+					default="0"
+					label="COM_MODULES_FIELD_CACHING_LABEL"
+					description="COM_MODULES_FIELD_CACHING_DESC">
+					<option
+						value="0">COM_MODULES_FIELD_VALUE_NOCACHING</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

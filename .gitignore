@@ -1,0 +1,93 @@
+# Joomla Core Files
+configuration.php
+configuration.php-*
+
+# Cache and Temporary Files
+cache/
+tmp/
+*.cache
+*.tmp
+
+# Logs
+logs/
+error_log
+*.log
+
+# Uploads and Media
+images/
+imgs/
+media/
+
+# Backup Files
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.swp
+*.swo
+*~
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.iml
+*.ipr
+*.iws
+
+# PHP
+*.php~
+php.ini
+php.ini-*
+
+# Node modules (se usar ferramentas de build)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer (se usar)
+vendor/
+composer.lock
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Build and Distribution
+dist/
+build/
+*.zip
+*.tar.gz
+*.rar
+
+# Test Files
+tests/_output/
+.phpunit.result.cache
+
+# Installation directories (instalações antigas/corrompidas)
+installation*/
+
+# Custom (adicione seus arquivos específicos aqui)
+*.txt
+!README.txt
+!LICENSE.txt
+!htaccess.txt
+!web.config.txt
+!robots.txt.dist
+

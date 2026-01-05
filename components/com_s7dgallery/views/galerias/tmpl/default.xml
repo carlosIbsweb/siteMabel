@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="Álbuns" option="View">
+        <message>
+                        <![CDATA[Categoria de álbuns]]>
+        </message>
+	</layout>
+	<fields name="request">
+		<fieldset name="request">
+		<field name="vai" type="sql" default="" label="Selecione a Categoria" query="SELECT id, title FROM #__categories where extension='com_s7dgallery'" key_field="id" value_field="title" />
+			
+
+			
+		</fieldset>
+	</fields>
+	
+</metadata>

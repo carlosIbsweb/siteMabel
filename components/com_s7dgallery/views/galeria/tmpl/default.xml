@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="Álbum" option="View">
+        <message>
+                        <![CDATA[Único álbum]]>
+        </message>
+    </layout>
+
+	
+	<fields name="request">
+		<fieldset name="request">
+		 <field name="id" type="sql" default="10" label="Álbum" query="SELECT id, titulo FROM #__s7dgallery where state='1'" key_field="id" value_field="titulo" required="true">
+<option value="">Selecione o Álbum</option>
+</field>
+			
+
+			
+		</fieldset>
+	</fields>
+</metadata>
